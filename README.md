@@ -28,6 +28,12 @@ The cloud-event-proxy is a Go-based application designed for delivering infrastr
   - State change detection
   - Performance considerations
   - Error handling and validation
+- **[File Watcher System](./ptp-plugin-analysis/file-watcher-detailed.md)**
+  - Configuration file monitoring
+  - Real-time update processing
+  - Interface role determination
+  - Metrics cleanup and updates
+  - Error handling and security validation
 
 ### Metrics System
 - **[Metrics Implementation](./metrics/README.md)**
@@ -52,6 +58,22 @@ The cloud-event-proxy is a Go-based application designed for delivering infrastr
   - Locked state logic
   - Threshold configuration
   - Node-level state aggregation
+- **[Holdover Management Examples](./state-logic/holdover-management-examples.md)**
+  - Complete holdover lifecycle with examples
+  - Real-world scenarios and timelines
+  - Network disruption and recovery patterns
+  - Code execution traces and state transitions
+
+## Architecture Diagrams
+- **[Complete System Architecture](./architecture-diagrams.md)**
+  - Overall system architecture and component relationships
+  - PTP operator plugin internal architecture
+  - Configuration update data flows
+  - PTP state processing flows
+  - Holdover state management visualization
+  - Metrics and events integration
+  - Complete system integration flow
+  - Error handling and recovery flows
 
 ## Key Components Analyzed
 
